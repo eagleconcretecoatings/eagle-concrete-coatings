@@ -28,22 +28,23 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // Smooth scrolling for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const href = this.getAttribute('href');
-        const target = document.querySelector(href);
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
-});
-
-// Handle anchor links from other pages (e.g., contact.html#contact-form)
 document.addEventListener('DOMContentLoaded', function() {
+    // Handle click events on anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const href = this.getAttribute('href');
+            const target = document.querySelector(href);
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Handle anchor links from other pages (e.g., contact.html#contact-form)
     if (window.location.hash) {
         const hash = window.location.hash;
         const target = document.querySelector(hash);
