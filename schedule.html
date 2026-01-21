@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule Service - Eagle Concrete Coatings LLC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>Eagle Concrete Coatings LLC</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="welcome.html" class="nav-link">About</a></li>
+                <li><a href="schedule.html" class="nav-link active">Schedule</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Schedule Your Service</h1>
+                <p class="page-subtitle">Book your concrete coating project today</p>
+            </div>
+        </section>
+
+        <!-- Service Packages -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Our Service Packages</h2>
+                <div class="schedule-grid">
+                    <div class="schedule-card">
+                        <h3>Basic Coating</h3>
+                        <div class="price">$3-5/sq ft</div>
+                        <ul>
+                            <li>Surface preparation</li>
+                            <li>Single coat application</li>
+                            <li>Basic sealer</li>
+                            <li>1-year warranty</li>
+                            <li>Perfect for garages & basements</li>
+                        </ul>
+                        <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                    </div>
+                    <div class="schedule-card">
+                        <h3>Premium Coating</h3>
+                        <div class="price">$5-8/sq ft</div>
+                        <ul>
+                            <li>Thorough surface preparation</li>
+                            <li>Multiple coat application</li>
+                            <li>High-quality sealer</li>
+                            <li>3-year warranty</li>
+                            <li>Color options available</li>
+                            <li>Perfect for commercial spaces</li>
+                        </ul>
+                        <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                    </div>
+                    <div class="schedule-card">
+                        <h3>Decorative Coating</h3>
+                        <div class="price">$8-15/sq ft</div>
+                        <ul>
+                            <li>Custom design consultation</li>
+                            <li>Decorative staining</li>
+                            <li>Patterns & textures</li>
+                            <li>Premium sealer</li>
+                            <li>5-year warranty</li>
+                            <li>Perfect for showrooms & patios</li>
+                        </ul>
+                        <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form -->
+        <section class="content-section" id="booking-form">
+            <div class="container">
+                <h2 class="section-title">Book Your Appointment</h2>
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <form style="background: white; padding: 3rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Property Address *</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                            <div class="form-group">
+                                <label for="serviceType">Service Type *</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="">Select a service</option>
+                                    <option value="basic">Basic Coating</option>
+                                    <option value="premium">Premium Coating</option>
+                                    <option value="decorative">Decorative Coating</option>
+                                    <option value="repair">Concrete Repair</option>
+                                    <option value="sealing">Sealing Only</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="squareFootage">Approximate Square Footage *</label>
+                                <input type="number" id="squareFootage" name="squareFootage" required>
+                            </div>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Start Date</label>
+                                <input type="date" id="preferredDate" name="preferredDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="timeframe">Preferred Timeframe</label>
+                                <select id="timeframe" name="timeframe">
+                                    <option value="">Select timeframe</option>
+                                    <option value="morning">Morning (8 AM - 12 PM)</option>
+                                    <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="projectDescription">Project Description</label>
+                            <textarea id="projectDescription" name="projectDescription" placeholder="Please describe your project, any specific requirements, or questions you may have..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="howDidYouHear">How did you hear about us?</label>
+                            <select id="howDidYouHear" name="howDidYouHear">
+                                <option value="">Select an option</option>
+                                <option value="google">Google Search</option>
+                                <option value="facebook">Facebook</option>
+                                <option value="referral">Referral</option>
+                                <option value="website">Website</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div style="text-align: center; margin-top: 2rem;">
+                            <button type="submit" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Request Free Estimate</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Timeline -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Our Process</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <div style="text-align: center; padding: 2rem;">
+                        <div style="width: 80px; height: 80px; background: #2c5aa0; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold; margin: 0 auto 1rem;">1</div>
+                        <h3 style="color: #2c5aa0; margin-bottom: 1rem;">Free Estimate</h3>
+                        <p style="color: #666;">We'll visit your property to assess the project and provide a detailed, no-obligation estimate.</p>
+                    </div>
+                    <div style="text-align: center; padding: 2rem;">
+                        <div style="width: 80px; height: 80px; background: #2c5aa0; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold; margin: 0 auto 1rem;">2</div>
+                        <h3 style="color: #2c5aa0; margin-bottom: 1rem;">Project Planning</h3>
+                        <p style="color: #666;">We'll create a detailed project plan and schedule that works with your timeline.</p>
+                    </div>
+                    <div style="text-align: center; padding: 2rem;">
+                        <div style="width: 80px; height: 80px; background: #2c5aa0; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold; margin: 0 auto 1rem;">3</div>
+                        <h3 style="color: #2c5aa0; margin-bottom: 1rem;">Professional Installation</h3>
+                        <p style="color: #666;">Our skilled team will complete your project with attention to detail and quality craftsmanship.</p>
+                    </div>
+                    <div style="text-align: center; padding: 2rem;">
+                        <div style="width: 80px; height: 80px; background: #2c5aa0; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold; margin: 0 auto 1rem;">4</div>
+                        <h3 style="color: #2c5aa0; margin-bottom: 1rem;">Final Inspection</h3>
+                        <p style="color: #666;">We'll walk through the completed project with you to ensure everything meets your expectations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Availability -->
+        <section class="content-section">
+            <div class="container">
+                <h2 class="section-title">Current Availability</h2>
+                <div style="background: white; padding: 3rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📅</div>
+                    <h3 style="color: #2c5aa0; margin-bottom: 1rem; font-size: 2rem;">We're Currently Booking</h3>
+                    <p style="font-size: 1.2rem; color: #666; margin-bottom: 2rem;">
+                        New projects for the next 2-3 weeks. Contact us today to secure your spot!
+                    </p>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                        <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+                            <h4 style="color: #2c5aa0; margin-bottom: 0.5rem;">Monday - Friday</h4>
+                            <p style="color: #666;">8:00 AM - 6:00 PM</p>
+                        </div>
+                        <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+                            <h4 style="color: #2c5aa0; margin-bottom: 0.5rem;">Saturday</h4>
+                            <p style="color: #666;">9:00 AM - 4:00 PM</p>
+                        </div>
+                        <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 10px;">
+                            <h4 style="color: #2c5aa0; margin-bottom: 0.5rem;">Sunday</h4>
+                            <p style="color: #666;">By Appointment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <h2>Ready to Get Started?</h2>
+                <p>Don't wait - book your free estimate today and see how we can transform your concrete surfaces.</p>
+                <a href="#booking-form" class="btn btn-primary">Book Free Estimate</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Eagle Concrete Coatings LLC</h3>
+                    <p>Professional concrete coating services you can trust.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="welcome.html">About</a></li>
+                        <li><a href="schedule.html">Schedule</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: info@eagleconcretecoatings.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Eagle Concrete Coatings LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
