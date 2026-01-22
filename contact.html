@@ -77,7 +77,9 @@
                     <!-- Contact Form -->
                     <div id="contact-form">
                         <h2 style="color: #2c5aa0; margin-bottom: 2rem; font-size: 2.5rem;">Send Us a Message</h2>
-                        <form id="quote-form" style="background: white; padding: 3rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <form id="quote-form" action="https://formspree.io/f/xreedvjz" method="POST" style="background: white; padding: 3rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                            <input type="hidden" name="_subject" value="New Contact Form Submission - Eagle Concrete Coatings">
+                            <input type="hidden" name="_next" value="contact.html?submitted=true">
                             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
                                 <div class="form-group">
                                     <label for="firstName">First Name *</label>

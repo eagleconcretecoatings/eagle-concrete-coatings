@@ -61,13 +61,19 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Form validation and submission
 document.addEventListener('DOMContentLoaded', function() {
+    // Check if user just submitted the form (redirected back with ?submitted=true)
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('submitted') === 'true') {
+        showMessage('Thank you for your message! We will get back to you within 24 hours.', 'success');
+        // Clean up the URL
+        window.history.replaceState({}, document.title, window.location.pathname);
+    }
+    
     const forms = document.querySelectorAll('form');
     
     forms.forEach(form => {
         form.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Basic form validation
+            // Basic form validation before allowing submission
             const requiredFields = form.querySelectorAll('[required]');
             let isValid = true;
             
@@ -100,28 +106,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
             });
             
-            if (isValid) {
-                // Show success message
-                const submitButton = form.querySelector('button[type="submit"]');
-                if (submitButton) {
-                    addLoadingState(submitButton);
-                }
-                
-                // Simulate form submission delay
-                setTimeout(() => {
-                    showMessage('Thank you for your message! We will get back to you within 24 hours.', 'success');
-                    form.reset();
-                    
-                    // Scroll to success message
-                    const messageDiv = document.querySelector('.form-message');
-                    if (messageDiv) {
-                        messageDiv.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 'center'
-                        });
-                    }
-                }, 1000);
-            } else {
+            if (!isValid) {
+                e.preventDefault();
                 showMessage('Please fill in all required fields correctly.', 'error');
                 
                 // Scroll to first error field
@@ -132,6 +118,14 @@ document.addEventListener('DOMContentLoaded', function() {
                         block: 'center'
                     });
                     firstError.focus();
+                }
+            } else {
+                // Form is valid, show loading state and let it submit to Formspree
+                const submitButton = form.querySelector('button[type="submit"]');
+                if (submitButton) {
+                    submitButton.textContent = 'Sending...';
+                    submitButton.disabled = true;
+                    submitButton.style.opacity = '0.7';
                 }
             }
         });
@@ -210,21 +204,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
-
-// Add loading state to form submissions
-function addLoadingState(button) {
-    const originalText = button.textContent;
-    button.textContent = 'Sending...';
-    button.disabled = true;
-    button.style.opacity = '0.7';
-    
-    // Reset after 3 seconds (simulate processing)
-    setTimeout(() => {
-        button.textContent = originalText;
-        button.disabled = false;
-        button.style.opacity = '1';
-    }, 3000);
-}
 
 // Remove duplicate form handler - already handled above
 
